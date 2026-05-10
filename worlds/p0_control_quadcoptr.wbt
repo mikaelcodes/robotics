@@ -1,0 +1,41 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.2425873209970359 0.590821660763803 -0.769468099965023 0.9803282141251504
+  position -2.2180694815270168 2.627482786147573 2.2924554217211184
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+  floorTileSize 1 1
+  floorAppearance Parquetry {
+    type "dark strip"
+  }
+}
+Mavic2Pro {
+  hidden position_0_0 5.455791326174036e-09
+  hidden linearVelocity_0 4.570464749557509e-14 1.567657741313974e-10 -4.0747249388848195e-14
+  hidden angularVelocity_0 -1.9035163980932058e-13 1.7194225592218423e-12 -3.335600860764393e-09
+  hidden position_5_0 1.2445755163053357e-08
+  hidden linearVelocity_5 1.4517461640569624e-10 -2.5991310563131124e-10 1.174235883702643e-11
+  hidden angularVelocity_5 -3.941760621228857e-09 1.4614340307286142e-12 5.279041832877825e-08
+  hidden position_6_0 4.796827408084176e-09
+  hidden linearVelocity_6 4.8743331693235173e-11 -3.594171617602203e-10 2.953267393731347e-10
+  hidden angularVelocity_6 -3.941719733235111e-09 1.1714987137009152e-07 5.2790959259178155e-08
+  hidden linearVelocity_7 -1.395670932845115e-09 -2.67686558299657e-10 8.863124448580164e-11
+  hidden angularVelocity_7 4.3908642273643474e-08 1.1714980631620036e-07 5.615134046015913e-08
+  translation -0.005199878170696004 -3.0758452498473383e-07 0.06557267222531744
+  rotation 6.579357886948109e-05 -0.9999999978176484 -5.992351015270932e-06 0.07011179469055413
+  controller "pythonControllerDrone"
+}

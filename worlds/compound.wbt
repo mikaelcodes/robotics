@@ -1,0 +1,105 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.19903725700032554 -0.23649383849996913 0.951028303825568 4.834318718543929
+  position -0.06614749392437268 0.3821019796708466 0.20488095511380916
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+WoodenBox {
+  translation -0.239408 -0.0554675 0.06
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.163094 -0.260231 0.06
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.172837 0.161056 0.06
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  translation 0.24103948259710697 -0.13604475651408973 -6.395125584441122e-05
+  rotation -0.0005212045979695755 -0.00037732420502165624 -0.9999997929860843 1.8883584845456918
+  controller "Epuck_mikael_code"
+}
+Solid {
+  translation -3.4028234663852886e+38 -3.4028234663852886e+38 3.4028234663852886e+38
+  rotation -0.42735745980018924 0.7892352918117762 -0.44099121954060516 -2.3377775084368992
+  children [
+    DEF MyShape Shape {
+      appearance Appearance {
+        material Material {
+        }
+        texture ImageTexture {
+        }
+        textureTransform TextureTransform {
+        }
+      }
+      geometry Sphere {
+        radius 0.1
+      }
+    }
+  ]
+  boundingObject USE MyShape
+  physics Physics {
+  }
+}
+RectangleArena {
+}
+Solid {
+  translation 2.2756843126375362e-18 1.3484418068876229e-18 0.04969071978377009
+  rotation 3.53809e-18 1 1.57032e-18 -1.5707953071795862
+  children [
+    DEF GO Group {
+      children [
+        Pose {
+          translation 0 0 0.05
+          children [
+            Shape {
+              geometry Sphere {
+                radius 0.03
+              }
+            }
+          ]
+        }
+        Pose {
+          translation 0 0 -0.05
+          children [
+            Shape {
+              geometry Sphere {
+                radius 0.03
+              }
+            }
+          ]
+        }
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.1 0 1
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.01
+            subdivision 3
+          }
+        }
+      ]
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE GO
+  physics Physics {
+  }
+}

@@ -1,0 +1,278 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.35673768079640383 -0.24011966164461437 0.9028182403959719 4.2337038617244245
+  position 0.47241914058089074 1.1502739866430298 1.2800948297807142
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+WoodenBox {
+  translation -0.327458 0.315663 0.06
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.35701 -0.375454 0.06
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.41996 0.361126 0.06
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  hidden position_0_0 0.6020397030447837
+  hidden position_0_1 -0.6020472167165849
+  hidden linearVelocity_0 -7.251686249941883e-05 -5.8445448258613225e-05 -0.00015346129782557228
+  hidden angularVelocity_0 0.005993601066811978 -0.0049970251820039635 -2.2485890267169313
+  hidden rotation_1 0 1 0 0.6020397030447839
+  hidden linearVelocity_1 -0.03731488015868351 -0.04470747035873446 9.214615459285368e-06
+  hidden angularVelocity_1 2.4131188102361762 -2.0225758008991224 -2.2654135450009734
+  hidden rotation_2 0 -1 0 0.6020472167165849
+  hidden linearVelocity_2 0.03711360229597614 0.044537224291509615 9.158569758582757e-06
+  hidden angularVelocity_2 -2.4011123988092917 2.012607525966305 -2.26510935341945
+  translation 0.4485712825207623 -0.24995493854203915 -7.746758566641067e-05
+  rotation 0.0002983110314515895 0.00015224918906259295 -0.9999999439153548 2.31716980507689
+  controller "Epuck_mikael_code"
+}
+Solid {
+  translation -3.4028234663852886e+38 -3.4028234663852886e+38 3.4028234663852886e+38
+  rotation -0.42735745980018924 0.7892352918117761 -0.4409912195406052 -2.337777508436899
+  children [
+    DEF MyShape Shape {
+      appearance Appearance {
+        material Material {
+        }
+        texture ImageTexture {
+        }
+        textureTransform TextureTransform {
+        }
+      }
+      geometry Sphere {
+        radius 0.1
+      }
+    }
+  ]
+  boundingObject USE MyShape
+  physics Physics {
+  }
+  linearVelocity 0 0 -2.5113600000000003
+}
+RectangleArena {
+}
+Solid {
+  translation -0.29225002056511296 -0.299498 0.02969647514817966
+  rotation -3.538084963092642e-18 -1 -1.5703239604419737e-18 1.5707959926867177
+  children [
+    DEF GO Group {
+      children [
+        Pose {
+          translation 0 0 0.05
+          children [
+            Shape {
+              geometry Sphere {
+                radius 0.03
+              }
+            }
+          ]
+        }
+        Pose {
+          translation 0 0 -0.05
+          children [
+            Shape {
+              geometry Sphere {
+                radius 0.03
+              }
+            }
+          ]
+        }
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.1 0 1
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.01
+            subdivision 3
+          }
+        }
+      ]
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE GO
+  physics Physics {
+  }
+  linearVelocity -7.844641284664373e-08 -7.520580948176389e-25 0.0007928114360423095
+  angularVelocity 2.5068350461861526e-23 -2.6148540684974463e-06 -1.0474778860808168e-29
+}
+Robot {
+  translation 9.549624016706112e-16 -1.0082000612158078e-09 0.03915949307432432
+  rotation 0.9999999999998568 -3.1959484566083506e-07 -4.292389910484288e-07 3.1486687429110166e-08
+  children [
+    DEF Body Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.1 0.05
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position -3.139898494660871e-08
+        axis 0 1 0
+        anchor 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "motor1"
+        }
+      ]
+      endPoint Solid {
+        translation 0.04999999999999998 0.06000000000000005 1.5699492473304352e-09
+        rotation 0.9999999999999999 -1.5699434805954394e-08 1.5699492473304354e-08 1.5708
+        children [
+          DEF wheel1 Shape {
+            appearance PBRAppearance {
+              baseColor 0 1 0
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+            }
+          }
+        ]
+        boundingObject USE wheel1
+        physics Physics {
+          mass 0.005
+        }
+        linearVelocity -1.0240963325612282e-08 1.9143213586310154e-08 0.006520163781962107
+        angularVelocity -4.754603076678311e-07 -3.267360195362306e-07 -5.1095512909159025e-09
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 3.139898743200734e-08
+        axis 0 1 0
+        anchor 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "motor2"
+        }
+      ]
+      endPoint Solid {
+        translation -0.04999999999999998 0.06000000000000005 1.5699493716003666e-09
+        rotation 0.9999999999999999 1.5699436048649146e-08 -1.569949371600367e-08 1.5708
+        children [
+          DEF wheel1 Shape {
+            appearance PBRAppearance {
+              baseColor 0 1 0
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+            }
+          }
+        ]
+        name "solid(1)"
+        boundingObject USE wheel1
+        physics Physics {
+          mass 0.005
+        }
+        linearVelocity 1.024092713402147e-08 1.914322197582024e-08 0.006520163782050781
+        angularVelocity -4.754606436439258e-07 3.2673507434174047e-07 5.1095446755608805e-09
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 3.530161060905446e-08
+        axis 0 1 0
+        anchor 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "motor3"
+        }
+      ]
+      endPoint Solid {
+        translation -0.04999999999999998 -0.060000000000000275 1.7650805304527225e-09
+        rotation 0.9999999999999999 1.7650740469618184e-08 -1.7650805304527232e-08 1.5708
+        children [
+          DEF wheel1 Shape {
+            appearance PBRAppearance {
+              baseColor 0 1 0
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+            }
+          }
+        ]
+        name "solid(2)"
+        boundingObject USE wheel1
+        physics Physics {
+          mass 0.005
+        }
+        linearVelocity 1.1802159321348445e-08 1.9059510609379318e-08 0.006520226061914857
+        angularVelocity -4.796070773715726e-07 3.6725736439268457e-07 5.891052699372872e-09
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position -3.530157182999861e-08
+        axis 0 1 0
+        anchor 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "motor4"
+        }
+      ]
+      endPoint Solid {
+        translation 0.04999999999999998 -0.060000000000000275 1.7650785914999303e-09
+        rotation 0.9999999999999999 -1.7650721080161485e-08 1.765078591499931e-08 1.5708
+        children [
+          DEF wheel1 Shape {
+            appearance PBRAppearance {
+              baseColor 0 1 0
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+            }
+          }
+        ]
+        name "solid(3)"
+        boundingObject USE wheel1
+        physics Physics {
+          mass 0.005
+        }
+        linearVelocity -1.1802182551730124e-08 1.9059511973988925e-08 0.00652022606201671
+        angularVelocity -4.796069516438942e-07 -3.6725790063600223e-07 -5.891048655637091e-09
+      }
+    }
+  ]
+  boundingObject USE Body
+  physics Physics {
+    mass 0.01
+  }
+  linearVelocity -1.4275247680044817e-14 1.9376383391882355e-08 0.0065200884265460115
+  angularVelocity -4.330233301646373e-07 -4.1513807035105996e-13 1.497412789679912e-15
+}

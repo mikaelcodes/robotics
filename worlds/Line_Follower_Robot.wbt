@@ -1,0 +1,43 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.15349094872177885 0.8184081702374019 0.5537586076524285 0.6531319244075096
+  position -0.4193073310551246 -0.14679818236739858 0.2827787235115827
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+  floorTileSize 1 1
+  floorAppearance Parquetry {
+    type "dark strip"
+  }
+}
+E-puck {
+  hidden position_0_0 88.43771006264157
+  hidden position_0_1 -88.03738464768313
+  hidden linearVelocity_0 -5.1182235458478825e-12 5.43524916160478e-12 9.606341883644038e-06
+  hidden angularVelocity_0 -2.1637669855141486e-10 -4.918928980056922e-10 -4.946367037497284e-05
+  hidden rotation_1 0 -1 0 5.773988022940264
+  hidden linearVelocity_1 -0.0010945948644705162 7.896227427267854e-05 3.5575591805782857e-06
+  hidden angularVelocity_1 3.730146485107459 -3.3296292133983196 -0.035000681819853614
+  hidden rotation_2 0 -1 0 5.695351004420943
+  hidden linearVelocity_2 0.0010945948603510308 -7.896223456873842e-05 3.557536440545786e-06
+  hidden angularVelocity_2 -3.7301464863760683 3.3296292112332946 -0.03500070598617947
+  translation 0.133541356011038 0.01472689315429467 -0.0001407743707188113
+  rotation 5.130037247578782e-10 -1.1262034920524975e-09 -0.9999999999999999 2.295404758656373
+  controller "Line_Follower_Controller"
+  controllerArgs [
+    ""
+  ]
+}

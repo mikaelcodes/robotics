@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+<robot name="robotic_arm">
+
+    <!-- Base link (fixed) -->
+    <link name="base">
+        <visual>
+            <geometry>
+                <box size="0.5 0.5 0.1" />
+            </geometry>
+            <material name="blue">
+                <color rgba="0 0 1 1"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.5 0.5 0.1" />
+            </geometry>
+        </collision>    
+    </link>
+
+    <!-- Link 1 -->
+    <link name="link1">
+        <visual>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+            <material name="red">
+                <color rgba="1 0 0 1"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- Joint 1 (Revolute between base and link1) -->
+    <joint name="joint1" type="revolute">
+        <origin xyz="0 0 0.5" rpy="0 0 0" />
+        <parent link="base" />
+        <child link="link1" />
+        <axis xyz="0 0 1" />
+        <limit lower="-3.14159265359" upper="3.14159265359" effort="100" velocity="0.1" />
+    </joint>
+
+    <!-- Link 2 -->
+    <link name="link2">
+        <visual>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+            <material name="green">
+                <color rgba="0 1 0 1"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- Joint 2 (Revolute between link1 and link2) -->
+    <joint name="joint2" type="revolute">
+        <origin xyz="0 0 1" rpy="0 0 0" />
+        <parent link="link1" />
+        <child link="link2" />
+        <axis xyz="0 0 1" />
+        <limit lower="-3.14159265359" upper="3.14159265359" effort="100" velocity="0.1" />
+    </joint>
+
+    <!-- Link 3 -->
+    <link name="link3">
+        <visual>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+            <material name="yellow">
+                <color rgba="1 1 0 1"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="0.1" length="1"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- Joint 3 (Revolute between link2 and link3) -->
+    <joint name="joint3" type="revolute">
+        <origin xyz="0 0 1" rpy="0 0 0" />
+        <parent link="link2" />
+        <child link="link3" />
+        <axis xyz="0 0 1" />
+        <limit lower="-3.14159265359" upper="3.14159265359" effort="100" velocity="0.1" />
+    </joint>
+
+</robot>

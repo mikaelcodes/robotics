@@ -1,0 +1,33 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/picaxe/microbot/protos/Microbot.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.3316453156084546 0.20124064185844534 0.9216906144142781 2.121725604067727
+  position 1.2189690960383979 -2.414986040777256 2.353896853141804
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 3 3
+}
+Microbot {
+  hidden position_0_0 252.22191284297477
+  hidden position_0_1 252.22191283134148
+  hidden translation_4 0.0001699330019420131 -1.00778211360403e-08 -2.6002379003631226e-05
+  hidden rotation_4 -0.9044086351496602 -0.13501547540565054 -0.40474169796021126 1.7637394406305562e-08
+  hidden translation_5 0.00016994302733297495 -1.4490746432789498e-08 -2.599957648141693e-05
+  hidden rotation_5 0.9134280840653551 -0.13969476672015396 0.3822754339369667 1.751796990803804e-08
+  hidden rotation_7 0 -1 0 0.8945005557913152
+  hidden rotation_8 0 -1 0 0.8945005441580254
+  translation 0.171588 -0.0274433 0.0256289
+  rotation 5.532896917114745e-05 0.9999999861824942 -0.00015676006110628194 0.4223164583383119
+  controller "LineFollower"
+}

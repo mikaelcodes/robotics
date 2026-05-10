@@ -1,0 +1,61 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.26918188701178175 0.3121337858813348 0.9111057081459655 1.5158862287590629
+  position -0.319760171272141 -1.9201300068721203 1.4109381552697349
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+WoodenBox {
+  translation -0.239408 -0.0554675 0.06
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.163094 -0.260231 0.06
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.172837 0.161056 0.06
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  translation -0.0373944 0.00848669 -6.39623e-05
+  rotation -3.1879935639149956e-05 0.00014569455867041422 0.9999999888783825 0.43086661395150433
+  controller "Epuck_mikael_code"
+}
+Solid {
+  translation -1.9066764371371727e+73 -1.8619213411000917e+50 5.245222190835378e+73
+  rotation -0.427357459800189 0.7892352918117764 -0.440991219540605 -2.3377775084368992
+  children [
+    DEF MyShape Shape {
+      appearance Appearance {
+        material Material {
+        }
+        texture ImageTexture {
+        }
+        textureTransform TextureTransform {
+        }
+      }
+      geometry Sphere {
+        radius 0.1
+      }
+    }
+  ]
+  boundingObject USE MyShape
+  physics Physics {
+  }
+}
+RectangleArena {
+}

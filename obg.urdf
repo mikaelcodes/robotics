@@ -1,0 +1,15 @@
+<robot name="example_robot">
+    <link name="base">
+        <visual>
+            <geometry>
+                <box size="1.0 1.0 1.0" />
+            </geometry>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="1.0 1.0 1.0" />
+            </geometry>
+        </collision>
+        
+    </link>
+</robot>
